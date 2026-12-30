@@ -1,0 +1,70 @@
+file,configuration,source,quantity
+Bearing.SLDPRT,Default,Project,1
+Blade1.SLDPRT,Default,Project,20
+Blade2.SLDPRT,Default,Project,20
+Blade3.SLDPRT,Default,Project,20
+Blade_nuppi.SLDPRT,Default,Project,100
+Combustion_C_Ring.SLDPRT,Default,Project,6
+Combustion_cap.SLDPRT,Default,Project,6
+Combustion_casing.SLDPRT,Default,Project,6
+Combustion_chamber.SLDPRT,Default,Project,6
+Combustion_shell.SLDPRT,Default,Project,1
+Compression_fan.SLDPRT,Default,Project,1
+Core.SLDPRT,Default,Project,1
+Core_plate.SLDPRT,Default,Project,1
+Flare_case.SLDPRT,Default,Project,1
+Flare_lever1.SLDPRT,Default,Project,40
+Flare_lever2.SLDPRT,Default,Project,40
+Flare_lever3.SLDPRT,Default,Project,40
+Front_compression_cap.SLDPRT,Default,Project,1
+Front_compression_fan_1.SLDPRT,Default,Project,1
+Front_compression_fan_2.SLDPRT,Default,Project,1
+Front_compression_fan_3.SLDPRT,Default,Project,1
+Front_compression_fan_4.SLDPRT,Default,Project,1
+Front_compression_hub.SLDPRT,Default,Project,1
+Front_turbine_hub.SLDPRT,Default,Project,1
+Fuel_port_cap.SLDPRT,Default,Project,6
+Heat_ring.SLDPRT,Default,Project,1
+hex nut structural gradeb 10_iso.sldprt,Hexagon Nut ISO - 7414 - M22 - W - N,Standard,1
+hex nut style 1 gradeab_iso.sldprt,ISO - 4032 - M5 - D - N,Standard,85
+hex screw gradeab_iso.sldprt,ISO 4017 - M4 x 8-N,Standard,10
+Intake_Casing.SLDPRT,Default,Project,1
+Intake_fan.SLDPRT,Default,Project,1
+Intake_structure.SLDPRT,Default,Project,1
+Main_Axis_Shaft.SLDPRT,Default,Project,1
+Mid_axis_cover.SLDPRT,Default,Project,1
+Mid_compression_cap.SLDPRT,Default,Project,1
+Mid_compression_fan.SLDPRT,Default,Project,1
+Mid_compression_link.SLDPRT,Default,Project,5
+Mid_compression_shaft.SLDPRT,Default,Project,1
+Nose_cone.SLDPRT,Default,Project,1
+plain washer normal grade a_iso.sldprt,Washer ISO 7089 - 5,Standard,25
+radial ball bearing_68_iso.sldprt,"ISO 15 RBB - 2935 - Full,SI,NC,Full_68",Standard,1
+Rear_casing.SLDPRT,Default,Project,1
+Rear_compression_fan_1.SLDPRT,Default,Project,1
+Rear_compression_fan_2.SLDPRT,Default,Project,1
+Rear_compression_fan_3.SLDPRT,Default,Project,1
+Rear_compression_hub.SLDPRT,Default,Project,1
+Rear_compression_link.SLDPRT,Default,Project,5
+Rear_compression_structure.SLDPRT,Default,Project,1
+Rear_turbine_hub.SLDPRT,Default,Project,1
+slotted cheese head screw_din.sldprt,DIN EN ISO 1207 - M5 x 8 - 8N,Standard,8
+socket countersunk head screw_iso.sldprt,ISO 10642 - M4 x 16 - 16N,Standard,5
+socket countersunk head screw_iso.sldprt,ISO 10642 - M6 x 25 - 25N,Standard,28
+socket head cap screw_iso.sldprt,ISO 4762 M5 x 8 - 8N,Standard,8
+socket head cap screw_iso.sldprt,ISO 4762 M5 x 16 - 16N,Standard,66
+socket head cap screw_iso.sldprt,ISO 4762 M5 x 20 - 20N,Standard,78
+socket head cap screw_iso.sldprt,ISO 4762 M5 x 25 - 25N,Standard,25
+torque nut 03_iso.sldprt,ISO 7042-M14-N,Standard,1
+Turbine_axis_spacer.SLDPRT,Default,Project,1
+Turbine_fan_1.SLDPRT,Default,Project,1
+Turbine_fan_2.SLDPRT,Default,Project,1
+Turbine_fan_3.SLDPRT,Default,Project,1
+Turbine_fan_4.SLDPRT,Default,Project,1
+Turbine_fan_5.SLDPRT,Default,Project,1
+Turbine_fan_6.SLDPRT,Default,Project,1
+Turbine_housing.SLDPRT,Default,Project,1
+Turbine_link.SLDPRT,Default,Project,5
+Turbine_Shaft.SLDPRT,Default,Project,1
+Turbine_spacer_1.SLDPRT,Default,Project,5
+Turbine_spacer_2.SLDPRT,Default,Project,5

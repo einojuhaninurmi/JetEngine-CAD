@@ -1,0 +1,84 @@
+parent_id,parent,child_id,child,kind,quantity_per_parent
+902690,Combustion_Stage,555863,Combustion_chamber,Assembly,6
+902690,Combustion_Stage,53380,Combustion_C_Ring,Part,6
+902690,Combustion_Stage,281298,Combustion_shell,Part,1
+902690,Combustion_Stage,773649,Intake_Casing,Part,1
+902690,Combustion_Stage,192629,hex nut style 1 gradeab_iso_ISO - 4032 - M5 - D - N,Part,25
+902690,Combustion_Stage,92610,plain washer normal grade a_iso_Washer ISO 7089 - 5,Part,25
+902690,Combustion_Stage,231844,socket countersunk head screw_iso_ISO 10642 - M6 x 25 - 25N,Part,3
+902690,Combustion_Stage,729262,socket head cap screw_iso_ISO 4762 M5 x 16 - 16N,Part,6
+902690,Combustion_Stage,690033,socket head cap screw_iso_ISO 4762 M5 x 20 - 20N,Part,18
+902690,Combustion_Stage,696259,socket head cap screw_iso_ISO 4762 M5 x 25 - 25N,Part,25
+555863,Combustion_chamber,426811,Combustion_cap,Part,1
+555863,Combustion_chamber,209150,Combustion_casing,Part,1
+555863,Combustion_chamber,845856,Combustion_chamber,Part,1
+555863,Combustion_chamber,264782,Fuel_port_cap,Part,1
+555863,Combustion_chamber,192629,hex nut style 1 gradeab_iso_ISO - 4032 - M5 - D - N,Part,10
+555863,Combustion_chamber,729262,socket head cap screw_iso_ISO 4762 M5 x 16 - 16N,Part,10
+555863,Combustion_chamber,690033,socket head cap screw_iso_ISO 4762 M5 x 20 - 20N,Part,10
+739547,Exhaust_Assembly_WORK,577491,Blade1,Part,20
+739547,Exhaust_Assembly_WORK,828289,Blade2,Part,20
+739547,Exhaust_Assembly_WORK,175089,Blade3,Part,20
+739547,Exhaust_Assembly_WORK,225601,Blade_nuppi,Part,100
+739547,Exhaust_Assembly_WORK,202970,Flare_case,Part,1
+739547,Exhaust_Assembly_WORK,582645,Flare_lever1,Part,40
+739547,Exhaust_Assembly_WORK,392741,Flare_lever2,Part,40
+739547,Exhaust_Assembly_WORK,409253,Flare_lever3,Part,40
+739547,Exhaust_Assembly_WORK,571283,Heat_ring,Part,1
+739547,Exhaust_Assembly_WORK,6870,Rear_casing,Part,1
+510571,Jet_engine,902690,Combustion_Stage,Assembly,1
+510571,Jet_engine,739547,Exhaust_Assembly_WORK,Assembly,1
+510571,Jet_engine,304171,Main_axis_assembly,Assembly,1
+304171,Main_axis_assembly,888341,Mid_compression_assembly,Assembly,1
+304171,Main_axis_assembly,753069,Rear_compression_assembly,Assembly,1
+304171,Main_axis_assembly,589027,Turbine_assembly,Assembly,1
+304171,Main_axis_assembly,48261,Core,Part,1
+304171,Main_axis_assembly,478531,Core_plate,Part,1
+304171,Main_axis_assembly,412545,Front_compression_cap,Part,1
+304171,Main_axis_assembly,334131,Intake_fan,Part,1
+304171,Main_axis_assembly,390847,Intake_structure,Part,1
+304171,Main_axis_assembly,159674,Main_Axis_Shaft,Part,1
+304171,Main_axis_assembly,875860,Mid_compression_cap,Part,1
+304171,Main_axis_assembly,384745,Nose_cone,Part,1
+304171,Main_axis_assembly,836669,Rear_compression_structure,Part,1
+304171,Main_axis_assembly,249391,Turbine_Shaft,Part,1
+304171,Main_axis_assembly,411398,hex nut structural gradeb 10_iso_Hexagon Nut ISO - 7414 - M22 - W - N,Part,1
+304171,Main_axis_assembly,277223,"radial ball bearing_68_iso_ISO 15 RBB - 2935 - Full,SI,NC,Full_68",Part,1
+304171,Main_axis_assembly,165894,socket countersunk head screw_iso_ISO 10642 - M4 x 16 - 16N,Part,5
+304171,Main_axis_assembly,231844,socket countersunk head screw_iso_ISO 10642 - M6 x 25 - 25N,Part,5
+304171,Main_axis_assembly,65860,socket head cap screw_iso_ISO 4762 M5 x 8 - 8N,Part,8
+304171,Main_axis_assembly,155671,torque nut 03_iso_ISO 7042-M14-N,Part,1
+888341,Mid_compression_assembly,541521,Compression_fan,Part,1
+888341,Mid_compression_assembly,273136,Front_compression_fan_1,Part,1
+888341,Mid_compression_assembly,692194,Front_compression_fan_2,Part,1
+888341,Mid_compression_assembly,106140,Front_compression_fan_3,Part,1
+888341,Mid_compression_assembly,78265,Front_compression_fan_4,Part,1
+888341,Mid_compression_assembly,876921,Front_compression_hub,Part,1
+888341,Mid_compression_assembly,44189,Mid_compression_link,Part,5
+888341,Mid_compression_assembly,636511,Mid_compression_shaft,Part,1
+888341,Mid_compression_assembly,231844,socket countersunk head screw_iso_ISO 10642 - M6 x 25 - 25N,Part,10
+753069,Rear_compression_assembly,82330,Mid_axis_cover,Part,1
+753069,Rear_compression_assembly,641645,Mid_compression_fan,Part,1
+753069,Rear_compression_assembly,473415,Rear_compression_fan_1,Part,1
+753069,Rear_compression_assembly,373291,Rear_compression_fan_2,Part,1
+753069,Rear_compression_assembly,870700,Rear_compression_fan_3,Part,1
+753069,Rear_compression_assembly,630282,Rear_compression_hub,Part,1
+753069,Rear_compression_assembly,144286,Rear_compression_link,Part,5
+753069,Rear_compression_assembly,231844,socket countersunk head screw_iso_ISO 10642 - M6 x 25 - 25N,Part,10
+589027,Turbine_assembly,199372,Turbine_link_assembly,Assembly,5
+589027,Turbine_assembly,507514,Bearing,Part,1
+589027,Turbine_assembly,450078,Front_turbine_hub,Part,1
+589027,Turbine_assembly,824749,Rear_turbine_hub,Part,1
+589027,Turbine_assembly,674066,Turbine_axis_spacer,Part,1
+589027,Turbine_assembly,116467,Turbine_fan_1,Part,1
+589027,Turbine_assembly,377849,Turbine_fan_2,Part,1
+589027,Turbine_assembly,322140,Turbine_fan_3,Part,1
+589027,Turbine_assembly,499197,Turbine_fan_4,Part,1
+589027,Turbine_assembly,741177,Turbine_fan_5,Part,1
+589027,Turbine_assembly,566305,Turbine_fan_6,Part,1
+589027,Turbine_assembly,108169,Turbine_housing,Part,1
+589027,Turbine_assembly,80306,hex screw gradeab_iso_ISO 4017 - M4 x 8-N,Part,10
+589027,Turbine_assembly,103020,slotted cheese head screw_din_DIN EN ISO 1207 - M5 x 8 - 8N,Part,8
+199372,Turbine_link_assembly,394350,Turbine_link,Part,1
+199372,Turbine_link_assembly,193144,Turbine_spacer_1,Part,1
+199372,Turbine_link_assembly,461459,Turbine_spacer_2,Part,1
