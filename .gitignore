@@ -1,0 +1,14 @@
+# Keep native models, exports, archives and local working files out of the showcase.
+*.[sS][lL][dD]*
+*.[sS][tT][eE][pP]
+*.[sS][tT][pP]
+*.[zZ][iI][pP]
+*.7z
+*.bak
+*.tmp
+~$*
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+desktop.ini
