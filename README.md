@@ -4,7 +4,7 @@ I modelled 56 parts and built the assembly in SOLIDWORKS, following the [CADD Sc
 
 ![Full assembly with the outer casing, chambers and intake visible](images/assembly.jpg)
 
-**[Parts list](data/parts.csv)** · **[Assembly review](REVIEW.md)** · **[STEP comparison](check_structure.py)**
+**[General assembly drawing (PDF)](drawings/Jet_Engine_General_Assembly.pdf)** · **[Parts list](data/parts.csv)** · **[Assembly review](REVIEW.md)** · **[STEP comparison](check_structure.py)**
 
 ## Inside the casing
 
@@ -16,13 +16,13 @@ Removing the casing from the view exposes the rows of blades along the shaft. Th
 
 ## How the assembly fits together
 
-Three assemblies sit directly under the main model. A single chamber assembly, for example, contains 34 parts including its fasteners. Placing it six times accounts for 204 of the 715 parts in the model.
+The drawing identifies the three top-level assemblies by item number. The table counts every part within each branch. A single chamber assembly, for example, contains 34 parts including its fasteners. Placing it six times accounts for 204 of the 715 parts in the model.
 
-| Branch | Modelled part occurrences | Standard hardware | Total parts |
+| Drawing item | Modelled part occurrences | Standard hardware | Total parts |
 | :--- | ---: | ---: | ---: |
-| Main axis | 59 | 59 | 118 |
-| Combustion stage | 32 | 282 | 314 |
-| Exhaust | 283 | 0 | 283 |
+| 1. Exhaust | 283 | 0 | 283 |
+| 2. Combustion stage | 32 | 282 | 314 |
+| 3. Main axis | 59 | 59 | 118 |
 | **Complete engine** | **374** | **341** | **715** |
 
 The 715 count includes repetitions. The assembly also contains 17 subassembly occurrences from eight subassembly files. The top-level file is excluded from both counts.
